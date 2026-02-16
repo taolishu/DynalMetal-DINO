@@ -1,0 +1,29 @@
+# arguments for dataset
+dataset: UHCS
+data_root: dataset/UHCS
+nclass: 4
+crop_size: 350
+
+# arguments for training
+epochs: 60
+batch_size: 2 # per GPU x 4 GPUs
+lr:  0.000005
+lr_multi: 40.0
+criterion:
+  name: OHEM
+  kwargs:
+    ignore_index: 255
+conf_thresh: 0.9
+
+# --- 新增部分 ---
+dynamic_threshold:
+  dt_start_epoch: 10  # 从第20个epoch开始启用动态衰减 (前19个epoch为热身)
+  xeu_select_gamma: 1.25 #衰减速率，值越大衰减越快
+  min_select_th: 0.05    # 最小阈值，防止衰减到0
+  drop_step: 1           # 每隔多少个epoch衰减一次
+# --- 新增结束 ---
+
+# arguments for model
+model: dpt
+backbone: dinov2_large
+lock_backbone: False

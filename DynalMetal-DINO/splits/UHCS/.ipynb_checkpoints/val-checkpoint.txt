@@ -1,0 +1,4 @@
+labeled_img/uhcs0006.jpg GT/uhcs0006.png
+labeled_img/uhcs0007.jpg GT/uhcs0007.png
+labeled_img/uhcs0075.jpg GT/uhcs0075.png
+labeled_img/uhcs0124.jpg GT/uhcs0124.png

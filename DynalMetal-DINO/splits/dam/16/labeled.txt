@@ -1,0 +1,16 @@
+labeled_img/micrograph10.jpg GT/micrograph10.png
+labeled_img/micrograph11.jpg GT/micrograph11.png
+labeled_img/micrograph12.jpg GT/micrograph12.png
+labeled_img/micrograph13.jpg GT/micrograph13.png
+labeled_img/micrograph14.jpg GT/micrograph14.png
+labeled_img/micrograph15.jpg GT/micrograph15.png
+labeled_img/micrograph16.jpg GT/micrograph16.png
+labeled_img/micrograph17.jpg GT/micrograph17.png
+labeled_img/micrograph18.jpg GT/micrograph18.png
+labeled_img/micrograph19.jpg GT/micrograph19.png
+labeled_img/micrograph20.jpg GT/micrograph20.png
+labeled_img/micrograph21.jpg GT/micrograph21.png
+labeled_img/micrograph22.jpg GT/micrograph22.png
+labeled_img/micrograph23.jpg GT/micrograph23.png
+labeled_img/micrograph24.jpg GT/micrograph24.png
+labeled_img/micrograph25.jpg GT/micrograph25.png

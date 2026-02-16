@@ -1,0 +1,10 @@
+labeled_img/micrograph0.jpg GT/micrograph0.png
+labeled_img/micrograph1.jpg GT/micrograph1.png
+labeled_img/micrograph2.jpg GT/micrograph2.png
+labeled_img/micrograph3.jpg GT/micrograph3.png
+labeled_img/micrograph4.jpg GT/micrograph4.png
+labeled_img/micrograph5.jpg GT/micrograph5.png
+labeled_img/micrograph6.jpg GT/micrograph6.png
+labeled_img/micrograph7.jpg GT/micrograph7.png
+labeled_img/micrograph8.jpg GT/micrograph8.png
+labeled_img/micrograph9.jpg GT/micrograph9.png
